@@ -1,0 +1,22 @@
+# Next.js
+.next/
+out/
+
+# Hardhat
+artifacts/
+cache/
+typechain-types/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Misc
+.DS_Store
+*.log
+coverage/
+coverage.json
